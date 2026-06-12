@@ -1,27 +1,29 @@
-  <!DOCTYPE html>
-  <html lang="en">
-  <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Faisal | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1055/1055687.png">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-  </head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Faisal | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1055/1055687.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
 
-  <body>
-      <header>
-  <h1>Faisal.dev</h1>
+<body>
+    <header>
+<h1>Faisal.dev</h1>
 
-<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+<div class="menu-toggle" id="menuToggle">☰</div>
   <nav id="nav">
-  <a href="#home" class="active">Home</a>
-  <a href="#services">Services</a>
-  <a href="#projects">Projects</a>
-  <a href="#contact">Contact</a>
+  <a href="#home" class="nav-link active">Home</a>
+  <a href="#services" class="nav-link">Services</a>
+  <a href="#projects" class="nav-link">Projects</a>
+  <a href="#contact" class="nav-link">Contact</a>
   </nav>
-<div class="toggle-btn" onclick="toggleMode()" id="modeBtn">
+<div class="toggle-btn" id="modeBtn">
     <i class='bx bx-moon'></i>
 </div>
   </header>
@@ -32,7 +34,7 @@
 
   <div class="glow-bg"></div>
 
-    <h1>Hi, I’m Faisal 👋</h1>
+    <h1>Hi, I'm Faisal 👋</h1>
     <h2>I build <span id="typing"></span></h2>
     <p>
       I design and develop modern, high-performance websites that help businesses grow.
@@ -90,7 +92,7 @@
   <div class="projects">
 
   <div class="project">
-  <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800">
+  <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" alt="E-Commerce Project">
   <div class="project-overlay">
   <h3>E-Commerce</h3>
   <p>Online store with modern UI</p>
@@ -98,7 +100,7 @@
   </div>
 
   <div class="project">
-  <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800">
+  <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800" alt="Landing Page Project">
   <div class="project-overlay">
   <h3>Landing Page</h3>
   <p>High conversion design</p>
@@ -106,7 +108,7 @@
   </div>
 
   <div class="project">
-  <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800">
+  <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" alt="Portfolio Project">
   <div class="project-overlay">
   <h3>Portfolio</h3>
   <p>Personal branding website</p>
@@ -114,7 +116,7 @@
   </div>
 
   <div class="project">
-  <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800">
+  <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800" alt="Business Site Project">
   <div class="project-overlay">
   <h3>Business Site</h3>
   <p>Corporate website design</p>
@@ -122,7 +124,7 @@
   </div>
 
   <div class="project">
-  <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=800">
+  <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=800" alt="Restaurant Website">
   <div class="project-overlay">
   <h3>Restaurant</h3>
   <p>Food business website</p>
@@ -130,7 +132,7 @@
   </div>
 
   <div class="project">
-  <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800">
+  <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800" alt="Agency Website">
   <div class="project-overlay">
   <h3>Agency</h3>
   <p>Creative agency website</p>
@@ -146,14 +148,14 @@
   <h2 class="section-title">Contact</h2>
 
   <div class="contact-box">
-  <input type="text" placeholder="Your Name">
-  <input type="email" placeholder="Your Email">
-  <textarea rows="5" placeholder="Your Project"></textarea>
-  <button class="btn">Send Message</button>
+  <input type="text" id="contactName" placeholder="Your Name" required>
+  <input type="email" id="contactEmail" placeholder="Your Email" required>
+  <textarea id="contactMessage" rows="5" placeholder="Your Project" required></textarea>
+  <button class="btn" id="sendBtn">Send Message</button>
   </div>
   </section>
 
-  <a href="#" class="up-arrow"><i class='bx bx-up-arrow-alt'></i></a>
+  <a href="#home" class="up-arrow"><i class='bx bx-up-arrow-alt'></i></a>
 
 
 
